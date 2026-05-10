@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797500186908",
+    "project_id": "lab5-authentication-7bed0",
+    "storage_bucket": "lab5-authentication-7bed0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797500186908:android:ae5fa8d506583dc61d1ad9",
+        "android_client_info": {
+          "package_name": "com.example.lab5_authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7MDVd3Ary681HPUYzxpakyydMTDtVj0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
